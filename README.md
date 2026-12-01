@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived, feel free to fork it!
+
 # Description
 
 An open source automated video creation tool for generating short-form video content. Short Video Maker combines text-to-speech, automatic captions, background videos, and music to create engaging short videos from simple text inputs.
